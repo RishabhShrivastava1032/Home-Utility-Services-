@@ -46,7 +46,59 @@
         <small class="error-text" id="roleError"></small>
        </fieldset>
 
-       
+       <!--name-->
+       <div class="form-block">
+        <label for="name">Full Name</label>
+        <div class="input-with-icon" id="fullNmaeBlock">
+          <span class="left-icon" aria-hidden="true">👤</span>
+          <input type="text" id="fullName" name="full_name" placeholder="Enter your full name" required />
+        </div>
+        <small class="error-text" id="fullNameError"></small>
+       </div>
+
+       <!--mobile Number-->
+       <div class="form-block">
+        <label for="mobileNumber">Mobile Number</label>
+        <div class="input-with-prifix" id="mobileBlock">
+          <span class="prefix"><span aria-hidden="true">IN</span> +91</span>
+          <input type="tel" id="mobileNumber" name="mobile" inputmode="numeric" placeholder="Enter your mobile number" autocomplete="tel-national" required />
+        </div>
+        <small class="error-text" id="mobileError"></small>
+       </div>
+       <!--otp verification -->
+       <fieldset class="form-block otp-block" id="otpBlock" aria-label="OTP Verification">
+        <legend>OTP Verification</legend>
+        <div class="otp-header">
+          <span id="otpStatusText" >Verify your nobile number</span>
+          <button type="button" id="sendOtpButton" class="button-secondary-sm">Send OTP</button>
+        </div>
+        <div class="otp-input" role="group" aria-label="Enter 4 digit OTP">
+          <input type="text" id="otp1" name="otp_1" class="otp-digit" inputmode="numeric" maxlength="1" aria-label="OTP digit 1" />
+          <input type="text" id="otp2" name="otp_2" class="otp-digit" inputmode="numeric" maxlength="1" aria-label="OTP digit 2" />
+          <input type="text" id="otp3" name="otp_3" class="otp-digit" inputmode="numeric" maxlength="1" aria-label="OTP digit 3" />
+          <input type="text" id="otp4" name="otp_4" class="otp-digit" inputmode="numeric" maxlength="1" aria-label="OTP digit 4" />
+        </div>
+        <div class="otp-actions">
+          <button type="button" id="verifyOtpButton" class="button-outline-sm">Verify OTP</button>
+          <span id="otpTimer" class="otp-timer" aria-live="polite"></span>
+        </div>
+        <small class="error-text" id="otpError"></small>
+       </fieldset>
+
+       <!--Email ID -->
+       <div class="form-block">
+        <label for="email">Email ID</label>
+        <div class="input-with-icon" id="emailBlock">
+          <span class="left-icon" aria-hidden="true"✉️ </span>
+            <input type="email"
+            id="emailid"
+            name="email"
+            placeholder="Enter your email ID"
+            autocomplete="email"
+            required />
+        </div>
+       </div>
+       </div>
     </section>
   </main>
 </body>
