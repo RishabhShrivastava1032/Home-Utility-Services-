@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Utility Services - Register</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="#.css" />
+</head>
+<body>
+  <main class="auth-block">
+    <section class="auth-card" aria-label="Home Utility Services Registration">
+      <header class="nav-bar" style="justify-content: space-between;">
+        <a href="index.html" class="back link" >Go to the Login Page</a>
+        <span class="logo">Registration</span>
+      </header>
+
+      <div class="heading-block">
+        <h1> Create Account</h1>
+        <p>Register to book Home Utility Services </p>
+      </div>
+
+      <form class="registrationForm" action="/api/v1/auth/register" method="POST" novalidate></form>
+      <!-- Role selection radio buttons-->
+       <fieldset class="form-group role-fieldset">
+        <legend>Select Role</legend>
+        <div class="radio-group">
+          <label class="radio-options">
+            <input type="radio" name="role" value="customer" checked required />
+            <span>Customer</span>
+          </label>
+          <lable class="radio-options">
+            <input type="radio" name="role" value="worker" required />
+            <span>Worker</span>
+          </lable>
+          <label class="radio-options">
+            <input type="radio" name="role" value="admin" required />
+            <span>Admin</span>
+          </label>
+        </div>
+        <small class="error-text" id="roleError"></small>
+       </fieldset>
+
+       
+    </section>
+  </main>
+</body>
+</html>
