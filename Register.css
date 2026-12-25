@@ -1,0 +1,103 @@
+:root{
+    --navy: #1e3a8a;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --amber: #f59e0b;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --surface: #f8fafc;
+    --error: #dc2626;
+    --border: #cbd5e1;
+    --success: #16a34a;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    padding : 16px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: var(--text);
+    min-height: 100vh;
+}
+
+.auth-block {
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-card {
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow: 0 12px 30px #0F172A;
+    padding : 22px 24px 28px;
+    border: 1px solid #e2e8f0;
+}
+
+.nav-bar {
+    display: flex;
+    margin-bottom: 14px;
+    gap: 10px;
+    align-items: center;
+}
+
+.back link {
+    font-size: 09rem;
+    font-weight: 600;
+    color: var(--navy);
+    text-decoration: none;
+}
+
+.back link:hover {
+    text-decoration: underline;
+}
+
+.logo {
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid #bfdbfe;
+    color: var(--navy);
+    background: #eff6ff;
+}
+
+.heading-block {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.heading-block h1 {
+    color: var(--navy);
+    font-size: 1.45rem;
+    font-weight: 700;
+}
+
+.heading-block p {
+    color: var(--navy);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 14px;
+    border: none:
+}
+
+.form-group label,
+.form-group legend {
+    margin-bottom: 6px;
+    color: var(--text);
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: block;
+}
