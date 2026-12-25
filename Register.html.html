@@ -89,7 +89,7 @@
        <div class="form-block">
         <label for="email">Email ID</label>
         <div class="input-with-icon" id="emailBlock">
-          <span class="left-icon" aria-hidden="true"✉️ </span>
+          <span class="left-icon" aria-hidden="true"✉️></span> 
             <input type="email"
             id="emailid"
             name="email"
@@ -97,8 +97,58 @@
             autocomplete="email"
             required />
         </div>
+        <small class="error-text" id="emailError"></small>
        </div>
+       <!--Password -->
+       <div class="form-block">
+        <label for="password">Password</label>
+        <div class="input-with-icon" id="passwordBlock">
+          <span class="left-icon"aria-hidden="true">🔒</span>
+          <input type="password"
+          id="password"
+          name="password"
+          placeholder="Enter your password"
+          autocomplete="new-password"
+          required />
+        </div>
+        <small class="error-text" id="passwordError"></small>
        </div>
+
+       <!--Confirm password-->
+       <div class="form-block">
+        <label for="confirmPassword">Confirm Password</label>
+        <div class="input-with-icon" id="confirmPasswordBlock">
+          <span class="left-icon" aria-hidden="true">🔒</span>
+          <input type="password"
+          id="confirmPassword"
+          name="confirm_password"
+          placeholder="Confirm your password"
+          autocomplete="new-password"
+          required />
+        </div>
+        <small class="error-text" id="confirmPasswordError"></small>
+       </div>
+       <!--full address-->
+       <div class="form-block">
+        <label for="address">Full Address</label>
+        <div class="input-with-icon textarea-wrap" id="addressBlock">
+          <span class="left-icon" aria-hidden="true">🏠</span>
+          <textarea id="address" name="address" placeholder="Enter your full address" rows="3" required></textarea>
+       </div>
+        <small class="error-text" id="addressError"></small>
+        </div>
+        <!--status bar-->
+        <div id="formBanner" class="form-banner hidden" role="alert"></div>
+
+        <!--submit button-->
+        <button type="submit" id="registerSubmitButton" class="button-primary">Register</button>
+
+        <!--Go to login page-->
+        <div class="login-redirect">
+          <span> Already have an account?</span>
+          <a href="index.html" id="goToLoginButton" class="button-outline" role="button"> Login Page</a>
+        </div>
+      </form>
     </section>
   </main>
 </body>
