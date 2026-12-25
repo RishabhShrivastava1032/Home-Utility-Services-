@@ -101,3 +101,39 @@ body {
     font-weight: 600;
     display: block;
 }
+
+.radio-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.radio-options {
+    cursor: pointer;
+    color: #334155;
+    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 8px;
+    gap: 6px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: relative;
+}
+
+.radio-options input[type="radio"] {
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.radio-options:has(input:checked) {
+    border-color: var(--primary);
+    background: #eff6ff;
+    color: var(--navy);
+}
+
+.
