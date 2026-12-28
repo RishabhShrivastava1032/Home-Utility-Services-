@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <main class="login-page">
+        <section class="login-card" aria-label="homeUtility Login">
+            <header class="nav-bar">
+                <span class="badge-tag">Login</span>
+            </header>
+
+            <div class="heading-block">
+                <h1>Wellcome Back</h1>
+                <p>Sign in to book Home utility Services to manage jobs.</p>
+            </div>
+
+            <form id="LoginForm" action="/api/v1/auth/login" method="POST" novalidate>
+                <fieldset class="form-Section" role-fieldset>
+                    <legend>Login As</legend>
+                    <div class="radio-buttons">
+                        <label class="radio-button">
+                            <input type="radio" name="role" value="customer" checked required />
+                            <span>Customer</span>
+                        </label>
+                        <label class="radio-button">
+                            <input type="radio" name="role" value="worker" required />
+                            <span>Worker</span>
+                        </label>
+                        <label class="radio-button">
+                            <input type="radio" name="role" value="admin" required />
+                            <span>Admin</span>
+                        </label>
+                    </div>
+                    <small class="error-text" id="roleError"></small>
+                </fieldset>
+
+                <div class="form-block">
+                    <label for="mobileNumber">Mobile Number</label>
+                    <div class="input-with-prefix" id="mobileNumber"></div>
+                    <span class="prefix">+91</span>
+                    <input type="tel" name="mobileNumber" id="loginMobile" inputmode="numeric" maxlength="10" placeholder="please enter your registered mobile number" autocomplete="tel-national" required />
+
+                </div>
+                <small class="error-text" id="mobileNumberError"></small>
+                </div>
+                <div class="form-block">
+                    <label for="loginPassword">Password</label>
+                    <div class="input-with-icon" id="loginpasswordblock">
+                        <input type="password" id="loginPassword" name="password" placeholder="Enter the password" autocomplete="current-password" required />
+                        <button type="button" id="togglePassword" class="eye-button" aria-label="Show-Password">
+                            Show
+                        </button>
+                    </div>
+                    <small class="error-text" id="loginPasswordError"></small>
+                </div>
+
+                <div class="forgetpassword-block">
+                    <a href="forgetpassowrd.html" id="forget-link">Forget Password</a>
+                </div>
+
+                <div id="loginButton" class="login-button hidden" role="alert"></div>
+                <button type="submit" id="loginSubmitButton" class="button-primary">
+                    Login
+                </button>
+
+                <div class="loginPage-button">
+                    <span>New to Home Utility</span>
+                    <a href="Register.html.html" id="gotoRegisterPage" class="button-outline" role="button">
+                        Create Account
+                    </a>
+                </div>
+
+            </form>
+        </section>
+    </main>
+</body>
+</html>
