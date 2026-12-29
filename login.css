@@ -1,0 +1,285 @@
+:root {
+    --navy: #1e3a8a;
+    --blue: #2563eb
+    --blue-hover:#1d4ed8;
+    --amber: #f59e0b;
+    --background: #f1f5f9;
+    --surface: #ffffff;
+    --soft: #f8fafc;
+    --text: #0f172a;
+    --muted: #64748b;
+    --border: #cbd5e1;
+    --danger: #dc2626;
+    --ok: #16a34a;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    color: var(--text);
+    background: var(--background);
+    place-items: center;
+    display: grid;
+    padding: 16px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-page {
+    width: 100%;
+    max-width: 430px;
+}
+
+.login-card {
+    box-shadow: 0 12px 28px #140f172a;
+    padding: 22px 24px 26px;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+    background: var(--surface);
+}
+
+.nav-bar {
+    margin-bottom: 14px;
+    justify-content: space-between;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+    background: var(--surface);
+}
+
+.badge-tag {
+    padding: 4px 10px;
+    font-weight: 999px;
+    font-size: 0.78rem;
+    color: var(--navy);
+    border: 1px solid #bfdbfe;
+    background: #eff6ff;
+}
+
+.heading-block {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.heading-block h1 {
+    margin: 0;
+    font-size: 1.45rem;
+    color: var(--navy);
+}
+
+.heading-block p {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-weight: 600;
+}
+
+.form-Section {
+    border: 0;
+    padding: 0;
+    margin: 0 0 14px;
+}
+
+.form-Section label, 
+.form-Section legend {
+    color: var(--text);
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.radio-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.radio-button {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: #334155;
+    background: var(--soft);
+    border-radius: 10px;
+    border: 1.5px solid var(--border);
+    padding: 10px;
+    gap: 7px;
+    align-items: center;
+    display: flex;
+}
+
+.radio-button input {
+    margin: 0;
+    accent-color: var(--blue);
+}
+
+.radio-button:has(input:checked) {
+    color: var(--navy);
+    background: #eff6ff;
+    border-color: var(--blue);
+}
+
+.input-with-prefix,
+.input-with-icon {
+    overflow: hidden;
+    background: var(--surface);
+    border-radius: 10px;
+    border: 1.5px solid var(--border);
+    align-items: center;
+    display: flex;
+    width: 100%;
+}
+
+.input-with-prefix:focus-within,
+.input-with-icon:focus-within {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px #1f2563eb;
+} 
+
+.input-with-prefix.invalid,
+.input-with-icon.invalid {
+    border-color: var(--danger);
+}
+
+.prefix {
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-right: 1px solid #e2e8f0;
+    background: var(--soft);
+    flex: 0 0 auto;
+    color: #0f172a;
+}
+
+.input-with-prefix input,
+.input-with-icon input {
+    background: transparent;
+    font-size: 0.92rem;
+    font: inherit;
+    padding: 11px 12px;
+    outline: 0;
+    border: 0;
+    min-width: 0;
+    flex: 1;
+}
+
+.eye-button {
+    cursor: pointer;
+    background: transparent;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--navy);
+    padding: 0 12px;
+    border: 0;
+}
+
+.error-text {
+    color: var(--danger);
+    font-size: 0.76rem;
+    font-weight: 600;
+    margin-top: 4px;
+    min-height: 15px;
+    display: block;
+}
+
+.forgetpassword-block {
+    margin: -4px 0 14px;
+    text-align: right;
+}
+
+.forgetpassword-block a {
+    color: var(--blue);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.forgetpassword-block a:hover {
+    text-decoration: underline;
+}
+
+.login-button {
+    margin-bottom: 12px;
+    font-weight: 500;
+    font-size: 0.85rem;
+    padding: 10px 12px ;
+    border-radius: 8px;
+}
+
+.login-button.hidden {
+    display: none;
+}
+
+.login-button.error {
+    color: var(--danger);
+    border: 1px solid#fecaca;
+    background: #fef2f2;
+}
+
+.login-button.success {
+    background: #f0fdf4;
+    color: var(--ok);
+    border: 1px solid #bbf7d0;
+}
+
+.button-primary,
+.button-outline {
+    cursor: pointer;
+    padding: 12px;
+    text-decoration: none;
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.button-primary {
+    border: 0;
+    color: #ffffff;
+    background: var(--blue);
+}
+
+.button-primary:hover:not(:disabled) {
+    background: var(--blue-hover);
+}
+
+.login-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.button-outline {
+    background: var(--surface);
+    margin-top: 8px;
+    border: 1.5px solid var(--border);
+    color: var(--navy);
+}
+
+.button-outline:hover {
+    border-color: var(--navy);
+    background: var(--soft);
+}
+
+.loginPage-button {
+    margin-top: 16px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+@media (max-width: 420px ) {
+    .login-card {
+        padding: 18px 16px 22px;
+    }
+
+    .radio-buttons {
+        grid-template-columns: 1fr;
+    }
+}
